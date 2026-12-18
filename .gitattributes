@@ -1,2 +1,7 @@
 * text=auto
 *.sh text eol=lf
+
+# The SUT is a third-party import: exclude it from GitHub language stats
+backend/** linguist-vendored
+frontend/** linguist-vendored
+packages/** linguist-vendored
